@@ -1,0 +1,60 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f7fb;
+}
+
+/* Sidebar */
+.bg-sidebar {
+    background: #ffffff;
+    border-right: 1px solid #e5e7eb;
+}
+
+/* Card */
+.bg-glass {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+/* Inputs */
+.input-box {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    outline: none;
+    resize: none;
+}
+
+/* Focus effect */
+.input-box:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 2px rgba(99,102,241,0.2);
+}
+
+/* Buttons */
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    background: linear-gradient(to right, #6366f1, #3b82f6);
+    color: white;
+    font-weight: 600;
+}
+
+.btn-success {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    background: #22c55e;
+    color: white;
+}
+
+/* Hover */
+button {
+    transition: 0.2s;
+}
+button:hover {
+    transform: scale(1.02);
+}
